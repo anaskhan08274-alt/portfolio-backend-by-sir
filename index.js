@@ -6,7 +6,7 @@ require("dotenv").config();
 const app = express();
 
 app.use(cors({
-  origin: "https://portfolio-six-kohl-1oh1tbusum.vercel.app",
+  origin: "*",
 }));
 
 app.use(express.json());
